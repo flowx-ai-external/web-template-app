@@ -4,11 +4,11 @@ Starter template for Angular app with FlowX Renderer SDK.
 
 ## Prerequisites
 
-* `Node.js` min version 24 - [Download Node.js](https://nodejs.org/en/download)
+* `Node.js` min version 26 - [Download Node.js](https://nodejs.org/en/download)
 
-* `Angular CLI` version 21. Install Angular CLI globally using the following command to install version 21:
+* `Angular CLI` version 22. Install Angular CLI globally using the following command to install version 22:
 ```
-npm install -g @angular/cli@21
+npm install -g @angular/cli@22
 ```
 
 This will allow you to run `ng` related commands from the terminal.
@@ -74,4 +74,4 @@ ng serve
 
 ### Prerequisites & Documentation
 
-[Using the Angular Renderer](https://docs.flowx.ai/docs/platform-deep-dive/core-components/renderer-sdks/angular-renderer)
+[Using the Angular Renderer](https://docs.flowx.ai/6.x/sdks/angular-renderer)
